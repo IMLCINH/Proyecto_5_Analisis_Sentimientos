@@ -1,5 +1,4 @@
 
-# Iván
 # 💬 Proyecto 5 - Análisis de Sentimientos
 
 
