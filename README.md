@@ -1,7 +1,7 @@
 # 💬 Proyecto 5 - Análisis de Sentimientos (NLP)
+# Iván
+# 💬 Proyecto 5 - Análisis de Sentimientos
 
-**Autor:** Iván
-**Proyecto:** ¿La opinión es positiva o negativa?
 
 ## 📋 ¿Qué hace este proyecto?
 
