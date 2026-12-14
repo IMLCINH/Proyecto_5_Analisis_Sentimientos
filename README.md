@@ -40,5 +40,8 @@ TF-IDF convierte las palabras en números para que el ordenador pueda entender e
 ## ✅ Conclusión
 
 El ordenador puede aprender a entender emociones en el texto. Esto sirve para que las empresas sepan rápido si sus clientes están contentos o enfadados sin tener que leer miles de comentarios uno a uno.
+
+<img width="935" height="550" alt="proyecto5_sentimientos_animado" src="https://github.com/user-attachments/assets/7b7cf903-6f46-465b-b6e6-2f41dda4fc48" />
+
 ---
 Autor: Iván Martín - Científico de Datos
